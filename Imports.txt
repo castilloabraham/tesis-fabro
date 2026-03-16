@@ -1,0 +1,5 @@
+sha2
+base64
+boto3
+solana-sdk
+solana-client
